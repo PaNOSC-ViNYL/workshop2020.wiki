@@ -156,4 +156,6 @@
 
 ### Teams:
 
-Mads + Zsolt in team1 Mousumi + Shervin + Andrea in team2 Carsten + Juncheng + Aljosa in team3
+Team 1: Mads + Zsolt
+Team 2: Mousumi + Shervin 
+Team 3: Carsten + Juncheng + Aljosa
