@@ -80,7 +80,7 @@
 
         - converter script to produce neutron distributions in openpmd format
 
-#### Mousumi Uphad.-Kahaly
+#### Mousumi Uphadhyay-Kahaly
 
     - Presentation ELI-ALPS
 
