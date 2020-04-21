@@ -95,7 +95,7 @@ Team 1: Mads + Zsolt
 Team 2: Mousumi + Shervin   
 Team 3: Carsten + Juncheng + Aljosa  
 
-#2020-04-21
+# 2020-04-21
 ## Morning scrum meeting
 ### Carsten:
 
