@@ -95,11 +95,11 @@ Team 1: Mads + Zsolt
 Team 2: Mousumi + Shervin   
 Team 3: Carsten + Juncheng + Aljosa  
 
-## 2020-04-21 Morning scrum meeting
-
+#2020-04-21
+## Morning scrum meeting
 ### Carsten:
 
-    - Started defining the vinyl base classes, relevant gh issue: [github.com/PaNOSC-ViNYL/pyvinyl/issues/1](https://github.com/PaNOSC-ViNYL/pyvinyl/issues/1)
+    - Started defining the vinyl base classes, relevant gh issue: https://github.com/PaNOSC-ViNYL/pyvinyl/issues/1
 
 ### Mads:
 
