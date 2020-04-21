@@ -91,6 +91,34 @@
     - Carsten presents and explains the tasks according to [gh issues]([github.com/PaNOSC-ViNYL/workshop2020/issues](https://github.com/PaNOSC-ViNYL/workshop2020/issues))
 
 ### Teams:
-Team 1: Mads + Zsolt
-Team 2: Mousumi + Shervin 
-Team 3: Carsten + Juncheng + Aljosa
+Team 1: Mads + Zsolt  
+Team 2: Mousumi + Shervin   
+Team 3: Carsten + Juncheng + Aljosa  
+
+## 2020-04-21 Morning scrum meeting
+
+### Carsten:
+
+    - Started defining the vinyl base classes, relevant gh issue: [github.com/PaNOSC-ViNYL/pyvinyl/issues/1](https://github.com/PaNOSC-ViNYL/pyvinyl/issues/1)
+
+### Mads:
+
+    - start work on abstract classes, work towards simex for now
+
+### Aljosa:
+    - study paper on beamline ID23 → paper is in issues
+    - use raytracing (faster)
+    - contact juncheng to coordinate interface to simex
+        - use openpmd format ## Mousumi:
+    - work on presentation on usage of ASE
+    - need to discuss points 4- in relevant gh issue
+### Shervin:
+    - nomad not a solution for temp. workflow
+    - nomad can convert various qmd formats to own internal formats
+
+### Juncheng:
+    - Make GAPD write pixelated images, so far only q,phi coordinates
+    - Consider treatment of coherence in GAPD
+
+### Zsolt:
+    - Finish pipeline to feed epoch data into mcstas
