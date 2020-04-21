@@ -122,3 +122,25 @@ Team 3: Carsten + Juncheng + Aljosa
 
 ### Zsolt:
     - Finish pipeline to feed epoch data into mcstas
+
+
+## Afternoon scrum meeting
+
+### Shervin
+    - Is there a data sharing mechanism, so eg ILL staff can access data that
+      was measured at EuXFEL or ESS without needing a serparate login. 
+        - This may be part of WP3 or WP6 but details are not known.
+       
+### Discussion about api design
+    - McStas is monolithic, so too much differentiation into calculators not
+      needed or may even lead to problems. possible solution: make special
+mcstas calculator, derived from abstract base calculator.
+
+### Juncheng
+    - GAPD pixelization, do it as in pysingfel
+    - calculate n photons from intensity:
+        - possible issues in pysingfel
+
+### Shervin
+    - looks into powder component for mcstas
+
