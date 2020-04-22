@@ -144,3 +144,53 @@ mcstas calculator, derived from abstract base calculator.
 ### Shervin
     - looks into powder component for mcstas
 
+# 2020-04-22
+## Morning scrum meeting
+### Shervin
+    - Tutorial mongodb tutorial
+    - will continue next week to setup prototype sim metadata db
+    - talked to mads about ase output feed into mcstas
+        - need more info from mousumi
+        - will work on cif to hkl
+
+
+
+### Mads
+    - Reading simex source to understand calculator classes
+    - wanted to use simex base classes, problem with installation on mac
+    - suggest to install on a linux cluster
+
+
+### Aljosa
+    - suggest to install simex on cluster to mitigate dependency problems
+    - will continue on beamline id23
+
+### Juncheng
+    - went through pysingfel equations for diffracted intensity and started implementing pixelation in 
+gapd
+
+
+### Zsolt
+    - finished example hdf file to be fed into mcstas
+    - needs more input on parametrization -> juncheng will show simex demo notebook to interested
+
+### Mousumi
+    - works on presentation
+    - wants to have analysis in same environment as sim
+    - wants to use tddft as rad-matter interaction
+    - presentation to come after review and comments from 
+    - works with shervin on nomad output and logs
+    - problem with connecting to maxwell
+
+### Carsten
+    - continue on vinyl-apis, start with top level class so mads can work against pyvinyl asap.
+
+### AoB
+    - Nicoletta (WP9) asked juncheng for content for social media postings, should be posted in the workshop slack first before sending out.
+    - Carsten will attend the PMC meeting this afternoon so not available for the afternoon scrum.
+
+
+
+
+    - 
+
