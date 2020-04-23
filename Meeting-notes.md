@@ -189,8 +189,31 @@ gapd
     - Nicoletta (WP9) asked juncheng for content for social media postings, should be posted in the workshop slack first before sending out.
     - Carsten will attend the PMC meeting this afternoon so not available for the afternoon scrum.
 
+# 2020-04-23
+## Morning scrum
+### Carsten
+    * continue on pyvinyl, had to figure out how to do the type checking
 
+### Mads
+    * prototype for mcstas api using calculators and parameters
+   
+### Juncheng
+    * Back on track to adjust GAPD code
 
+### Zsolt
+    * Trying to catch up with OO programming in py
 
-    - 
+### Mousumi
+    * Conversion tool to convert QE output
+
+### Presentation by Mousumi
+    * DFT and TDDFT sims for s2e simulations
+    * Use ASE as interface to multiple DFT codes
+    * installation instructions 
+    -> can also use conda but DFT codes must be installed separately
+    * need a central pseudopotential repository
+    * crystal structures must come from somewhere -> eg COD
+    * QE has own file format
+    * <-> could use ase's converter (write) or openbabel
+    * perspectively also tddft can be run through ase
 
