@@ -217,3 +217,58 @@ gapd
     * <-> could use ase's converter (write) or openbabel
     * perspectively also tddft can be run through ase
 
+# 2020-04-24
+
+## Morning scrum
+### Carsten
+    * implemented dump, work on serialization
+    * will have to 
+
+### Mads
+    * will continue on simex/pyvinyl abstrac calcs
+    * asks for more details on features of pyvinyl to be able to take over some
+      from carsten
+   
+### Juncheng
+    * has finalized GAPD refactoring
+    * write interface to GAPD (GAPDCalculator)
+    * will try to catch up over weekend
+
+### Zsolt
+    * made progress in structuring code. shows current status. question about
+      accessors in simex. will convert script to notebook and adopt simex style
+and accessors.
+
+### Aljosa
+    * plan to have first prototype for simex in oasys with python scrip widget.
+    * original plan to pipe data directly but carsten recommends to dump to file
+      between shadow and simex
+
+### Shervin
+    * played with mongo
+    * install ase on laptop, rewrite instructions in script
+    * use ase tools to QE <-> ASE
+    * create openpmd from zsolt's script to inject into mongodb
+<!--  -->
+<!-- ## Morning scrum -->
+<!-- ### Carsten -->
+<!--     * <++> -->
+<!--  -->
+<!-- ### Mads -->
+<!--     * <++> -->
+<!--     -->
+<!-- ### Juncheng -->
+<!--     * <++> -->
+<!--  -->
+<!-- ### Zsolt -->
+<!--     * <++> -->
+<!--  -->
+<!-- ### Mousumi -->
+<!--     * <++> -->
+<!--  -->
+<!-- ### Aljosa -->
+<!--     * <++> -->
+<!--  -->
+<!-- ### Shervin -->
+<!--     * <++> -->
+<!--  -->
