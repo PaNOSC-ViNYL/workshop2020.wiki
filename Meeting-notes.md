@@ -256,7 +256,8 @@ and accessors.
     * <++>
 
 ### Mads
-    * <++>
+    * Introduced basic checks of parameters in McStasParameter class
+    * Worked on introducing input_path in McStasScript as required by SimEx
 
 ### Juncheng
     * <++>
