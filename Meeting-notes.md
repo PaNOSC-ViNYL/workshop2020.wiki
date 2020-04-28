@@ -249,7 +249,70 @@ and accessors.
     * install ase on laptop, rewrite instructions in script
     * use ase tools to QE <-> ASE
     * create openpmd from zsolt's script to inject into mongodb
-<!--  -->
+
+# 2020-04-27
+## Morning scrum
+### Carsten
+    * <++>
+
+### Mads
+    * <++>
+
+### Juncheng
+    * <++>
+
+### Zsolt
+    * <++>
+
+### Mousumi
+    * <++>
+
+### Aljosa
+    * <++>
+
+### Shervin
+    * <++>
+
+# 2020-04-28
+## Morning scrum
+### Carsten
+    * <++>
+
+### Mads
+    * Uploaded repo for vinyl-mcstas prototype, had to implement input path
+    * needs more unit testing
+    * can take more work for the remainder
+
+### Juncheng
+    * working on bugs
+    * try finishing gapd calculator
+    * beam parameters in oasys, discussion with aljosa. suggested to make a
+      polychromatic beam. 
+
+### Zsolt
+    * Uploaded files to neutrontools repo -> Mads will review, branch
+      simex-compatible
+
+### Mousumi
+    * Tested ase converter back and forth, works ok
+    * calculate form factor: 
+    * need to explore interesting target for mcstas diffraction calculation
+
+### Aljosa
+    * will finish example on simex in oasys today
+    * can also do polychromatic diffraction with spectrum extracted from rays
+    * needs to figure out meaning of columns in oasys/shadow
+
+### Shervin
+    * went throug ASE doc to provide only last iteration data
+    * openpmd insertion into mongo: more natural in json format, spent time on
+      conversion. no conversion as of yet. issue 190 is about this. no copy
+constructor for openpmd series. can work around by saving directly into json.
+tried insertion into mongo with file. suggests to use different.
+    * will spend time with mads, mousumi.
+    * need common compute resources -> juncheng will contact wp6p
+
+<!-- 
 <!-- ## Morning scrum -->
 <!-- ### Carsten -->
 <!--     * <++> -->
