@@ -263,7 +263,7 @@ and accessors.
     * <++>
 
 ### Zsolt
-    * <++>
+    * Continues the implementation of Calculator and Parameter classes in SimEx needed for the demo laser-driven neutron source 
 
 ### Mousumi
     * <++>
