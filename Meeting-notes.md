@@ -260,7 +260,8 @@ and accessors.
     * Worked on introducing input_path in McStasScript as required by SimEx
 
 ### Juncheng
-    * <++>
+    * Discuss data format from ray-tracing with Aljosa
+    * Finish SimEx GAPD calculator unittest 
 
 ### Zsolt
     * Continues the implementation of Calculator and Parameter classes in SimEx needed for the demo laser-driven neutron source 
