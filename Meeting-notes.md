@@ -269,7 +269,8 @@ and accessors.
     * <++>
 
 ### Aljosa
-    * <++>
+    * figure out output of Oasys objects
+    * has successfully installed SimEx and ran the test scripts with Juncheng's support
 
 ### Shervin
     * <++>
