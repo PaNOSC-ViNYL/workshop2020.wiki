@@ -115,6 +115,7 @@ Team 3: Carsten + Juncheng + Aljosa
 ### Shervin:
     - nomad not a solution for temp. workflow
     - nomad can convert various qmd formats to own internal formats
+    - Files in the nomad repository not match the metadata systematically, finding files in Nomad is not an easy task
 
 ### Juncheng:
     - Make GAPD write pixelated images, so far only q,phi coordinates
@@ -274,7 +275,9 @@ and accessors.
     * has successfully installed SimEx and ran the test scripts with Juncheng's support
 
 ### Shervin
-    * <++>
+    * use Zsolt's script to produce an openPMD file to insert into MongoDB
+    * check how scheme validation works in Mongo
+    * find tools to convert from hd5 to json openPMD
 
 # 2020-04-28
 ## Morning scrum
@@ -307,13 +310,18 @@ and accessors.
     * needs to figure out meaning of columns in oasys/shadow
 
 ### Shervin
-    * went throug ASE doc to provide only last iteration data
-    * openpmd insertion into mongo: more natural in json format, spent time on
-      conversion. no conversion as of yet. issue 190 is about this. no copy
-constructor for openpmd series. can work around by saving directly into json.
-tried insertion into mongo with file. suggests to use different.
-    * will spend time with mads, mousumi.
-    * need common compute resources -> juncheng will contact wp6p
+* went through ASE doc to provide only last iteration data when converting QE into CIF
+  * tools for CIF -> QE -> CIF -> HKL are available to get the form factors for McStas
+* openpmd insertion into mongo: more natural in json format, spent time on
+  conversion. no conversion as of yet. Several issues on github on that:
+  * https://github.com/openPMD/openPMD-api/issues/459
+  * https://github.com/openPMD/openPMD-api/issues/290
+  * https://github.com/openPMD/openPMD-api/issues/171
+
+  can work around by saving directly into json.
+* tried insertion into mongo with file. openPMD JSON too verbose, makes query difficult. Need scripts to convert openPMD json into slimmer BSON
+* will spend time with mads, mousumi.
+* need common compute resources -> juncheng will contact wp6p
 
 <!-- 
 <!-- ## Morning scrum -->
@@ -336,5 +344,5 @@ tried insertion into mongo with file. suggests to use different.
 <!--     * <++> -->
 <!--  -->
 <!-- ### Shervin -->
-<!--     * <++> -->
+<!--     * worked on Jupyter notebook draft for Mousumi: installed notebook, ASE, and Quantum-Espresso (with some problems in compilation not yet solved)
 <!--  -->
