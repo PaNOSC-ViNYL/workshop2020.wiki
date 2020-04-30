@@ -323,26 +323,73 @@ and accessors.
 * will spend time with mads, mousumi.
 * need common compute resources -> juncheng will contact wp6p
 
-<!-- 
-<!-- ## Morning scrum -->
-<!-- ### Carsten -->
-<!--     * <++> -->
-<!--  -->
-<!-- ### Mads -->
-<!--     * <++> -->
-<!--     -->
-<!-- ### Juncheng -->
-<!--     * <++> -->
-<!--  -->
-<!-- ### Zsolt -->
-<!--     * <++> -->
-<!--  -->
-<!-- ### Mousumi -->
-<!--     * <++> -->
-<!--  -->
-<!-- ### Aljosa -->
-<!--     * <++> -->
-<!--  -->
-<!-- ### Shervin -->
-<!--     * worked on Jupyter notebook draft for Mousumi: installed notebook, ASE, and Quantum-Espresso (with some problems in compilation not yet solved)
-<!--  -->
+# 2020-04-29
+## Morning scrum
+
+### Discussion on Format of Demo:
+Shervin: 
+    - ask about repository github
+    - jupyternotebook + documentation
+
+Mads:
+    - Set up a quick powder diffracttor instrument for Shervin
+    - Remind the observers to attend the presentation
+    - Carsten can send the invitation
+
+### Mads:
+    - Add more tests for McStats with new functions
+    - Review Zolts code
+    Today:
+    - Convert mcpo to openPMD
+    - Make Zolts output as the input of McStas
+
+### Shervin:
+    - mcpl into openPMD could be to much work?
+    - Mads: openPMD has its own API to write 
+
+### Ajosa:
+    - Needs help to write output conforming openopmd standard
+    - Will use Oasys to python code
+    - Oasys + SimEx docker to be prepared
+
+### Zsolt:
+    - Parameters as a dictionary
+
+### Shervin:
+    - Jupyternote book for Mousumi, to run ase. To find the right potential.
+    Today:
+    - HKL fileformat for McStats.
+
+### Carsten:
+    - Documentation for new pyvinyl API
+    - Short meeting at 9:00 AM
+
+
+# 2020-04-30
+## Morning scrum
+### Carsten
+    * start demo notebook, 
+
+### Mads
+    * looked into hdf writer from mcpl (?)
+
+### Juncheng
+    * aljosa's environment works, prepare demo for mono and polychromatic source
+      with oasys beamlines.
+
+### Zsolt
+    * jupyter notebook demo ready, will test some more
+
+### Mousumi
+    * absent today
+
+### Aljosa
+    * advanced with juncheng, has 2 interfaces: oasys gui and mock py script
+      widgets: openpmd from shadow, gapd calculator & jupyter notebook bypassing
+      oasys only shadow for raytracing, attached to GAPDCalculator. Marco maybe able to 
+
+### Shervin
+    * worked on demo for mousumi, include mads neutron instrument. uploaded to
+      github. write readme with installation instructions. need mpich (mcstas
+crashed with openmpi, works with mpich).
+
